@@ -33,7 +33,8 @@ friendsList.remove(friendName);
 public ArrayList<String> GetFriends() {
 return friendsList;
 }
-}```
+}
+```
 ### Инструкции:
 1. Ознакомьтесь с кодом.
 2. Обратите внимание на стиль кодирования, именование переменных и методов, структуру
