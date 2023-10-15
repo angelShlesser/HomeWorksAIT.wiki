@@ -42,3 +42,35 @@ return friendsList;
 3. Выпишите все замечания, которые у вас возникли по коду, и предложите свои
 корректировки.
 4. Объясните причины ваших предложений.
+
+## Задание на отработку code review в Java
+### Цель: Продолжить практику проведения code review.
+### Задача: Провести code review для следующего кода на Java.
+### Пример кода для ревью:
+```
+package com.example;
+public class Calculator {
+public int addValues(int a, int b) {
+return a + b;
+}
+public int substractValues(int a, int b) {
+return a - b;
+}
+public int multiplyValues(int a, int b) {
+return a * b;
+}
+public int divideValues(int a, int b) {
+return a / b;
+}
+public double percentage(int total, int percent) {
+return (total / 100) * percent;
+}
+}
+```
+### Инструкции:
+1. Ознакомьтесь с кодом.
+2. Обратите внимание на стиль кодирования, именование переменных и методов, структуру
+кода, логику работы программы.
+3. Выпишите все замечания, которые у вас возникли по коду, и предложите свои
+корректировки.
+4. Объясните причины ваших предложений.
