@@ -48,7 +48,7 @@
 
     Напишите соответствующие тесты для метода updateSuperhero в тестовом классе SuperheroManagerTest.
 <details>
-  <summary>Список Супер Героев</summary>
+  <summary>Список Супер Героев для Тестов</summary>
   
   ```javascript
 Superhero superheroSuperman = new Superhero("Superman", 10, 35);
