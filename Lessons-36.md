@@ -47,4 +47,49 @@
     Реализуйте дополнительный метод void updateSuperhero(String name, Superhero newSuperhero) в классе SuperheroManager, который позволяет обновить информацию о супергерое по имени.
 
     Напишите соответствующие тесты для метода updateSuperhero в тестовом классе SuperheroManagerTest.
+<details>
+  <summary>Список Супер Героев</summary>
+  
+  ```javascript
+Superhero superheroSuperman = new Superhero("Superman", 10, 35);
+Superhero superheroSpiderMan = new Superhero("Spider-Man", 8, 30);
+Superhero superheroWonderWoman = new Superhero("Wonder Woman", 9, 28);
+Superhero superheroIronMan = new Superhero("Iron Man", 7, 40);
+Superhero superheroBlackWidow = new Superhero("Black Widow", 6, 35);
+Superhero superheroCaptainAmerica = new Superhero("Captain America", 9, 35);
+Superhero superheroThor = new Superhero("Thor", 8, 1500);
+Superhero superheroHulk = new Superhero("Hulk", 10, 45);
+Superhero superheroAquaman = new Superhero("Aquaman", 7, 35);
+Superhero superheroWonderMan = new Superhero("Wonder Man", 8, 32);
+Superhero superheroBlackPanther = new Superhero("Black Panther", 7, 35);
+Superhero superheroFlash = new Superhero("Flash", 9, 30);
+Superhero superheroGreenLantern = new Superhero("Green Lantern", 8, 35);
+Superhero superheroAntMan = new Superhero("Ant-Man", 7, 45);
+Superhero superheroWolverine = new Superhero("Wolverine", 10, 60);
+Superhero superheroStorm = new Superhero("Storm", 9, 40);
+Superhero superheroDoctorStrange = new Superhero("Doctor Strange", 8, 45);
+Superhero superheroScarletWitch = new Superhero("Scarlet Witch", 7, 35);
+Superhero superheroCaptainMarvel = new Superhero("Captain Marvel", 8, 30);
+Superhero superheroBlackCanary = new Superhero("Black Canary", 7, 33);
+Superhero superheroShazam = new Superhero("Shazam", 9, 32);
+Superhero superheroGreenArrow = new Superhero("Green Arrow", 8, 37);
+Superhero superheroCatwoman = new Superhero("Catwoman", 7, 35);
+Superhero superheroBatgirl = new Superhero("Batgirl", 8, 29);
+Superhero superheroRobin = new Superhero("Robin", 7, 22);
+Superhero superheroNightwing = new Superhero("Nightwing", 9, 31);
+Superhero superheroJoker = new Superhero("Joker", 6, 40);
+Superhero superheroHarleyQuinn = new Superhero("Harley Quinn", 7, 29);
+Superhero superheroPenguin = new Superhero("Penguin", 5, 54);
+Superhero superheroRiddler = new Superhero("Riddler", 6, 41);
+Superhero superheroTwoFace = new Superhero("Two-Face", 7, 39);
+Superhero superheroScarecrow = new Superhero("Scarecrow", 5, 42);
+Superhero superheroPoisonIvy = new Superhero("Poison Ivy", 6, 36);
+Superhero superheroBane = new Superhero("Bane", 9, 40);
+Superhero superheroRa'sAlGhul = new Superhero("Ra's al Ghul", 10, 700);
+Superhero superheroDeathstroke = new Superhero("Deathstroke", 8, 55);
+
+// И так далее...
+  ```
+  
+</details>
 
