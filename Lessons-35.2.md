@@ -2,7 +2,8 @@
 ### Цель: Отработать навыки проведения code review, научиться выявлять и корректировать ошибки, улучшать структуру и читаемость кода, давать обратную связь коллегам.
 ### Задача: Провести code review для предоставленного кода на Java.
 ### Пример кода для ревью:
-```package de.cohort33.review;
+```java
+package de.cohort33.review;
 import java.util.ArrayList;
 public class User {
 private String user_name;
@@ -47,7 +48,7 @@ return friendsList;
 ### Цель: Продолжить практику проведения code review.
 ### Задача: Провести code review для следующего кода на Java.
 ### Пример кода для ревью:
-```
+```java
 package com.example;
 public class Calculator {
 public int addValues(int a, int b) {
