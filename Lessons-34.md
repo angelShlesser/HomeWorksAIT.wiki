@@ -2,7 +2,8 @@
 
 _**Код для тестирования:**_
 
-```public class StringProcessor {
+```java
+public class StringProcessor {
 
     public String concatenate(String str1, String str2) {
         return str1 + str2;
