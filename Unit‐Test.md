@@ -47,7 +47,7 @@ Unit-тесты должны быть быстрыми, чтобы их можн
 	
 **Пример создания Unit-теста с JUnit**
 Предположим, у вас есть класс `Calculator` с методом `add()`, который складывает два числа:
-	```
+	```java
 	public class Calculator {
 	    public int add(int a, int b) {
 	        return a + b;
@@ -57,7 +57,7 @@ Unit-тесты должны быть быстрыми, чтобы их можн
 		
 Чтобы написать тест для этого метода, создайте новый класс, например, `CalculatorTest`:
 	
-	```
+	```java
 		import org.junit.jupiter.api.Assertions;
 		import org.junit.jupiter.api.Test;
 
