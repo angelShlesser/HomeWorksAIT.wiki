@@ -12,10 +12,10 @@ LOGGER:
    <version>1.4.11</version>
 </dependency>
 ```
-![](https://photos.app.goo.gl/wMBwcRKpMTnwz9d89)
+![](https://i.ibb.co/47M3GDX/2023-10-29-172330.png)
 ну а дальше, добавить в файлы классов при создании переменных
 ``` java
 private static final Logger LOGGER = LoggerFactory.getLogger(User.class);
 ```
 `User.class` меняем в каком файле используем LOGGER
-![Фото для class](https://photos.app.goo.gl/6GduBaqGBPQmLc7F6)
+![](https://i.ibb.co/mcgybcb/2023-10-29-171326.png)
