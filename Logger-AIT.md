@@ -1,5 +1,5 @@
 LOGGER:
-в pom.xml добавить после <dependencies>
+в `pom.xml` добавить после <dependencies>
 ``` java
 <dependency>
     <groupId>org.slf4j</groupId>
@@ -57,3 +57,30 @@ private static final Logger LOGGER = LoggerFactory.getLogger(User.class);
 </configuration>
 ```
 ![](https://i.ibb.co/gWPwRwy/2023-10-31-204554.png)
+
+Пример `pom.xml` c перемеными:
+``` java
+<properties>
+    <maven.compiler.source>19</maven.compiler.source>
+    <maven.compiler.target>19</maven.compiler.target>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <logback.version>1.2.3</logback.version>
+    <slf4j.version>1.7.30</slf4j.version>
+</properties>
+
+<dependencies>
+
+    <!-- Logback -->
+    <dependency>
+        <groupId>ch.qos.logback</groupId>
+        <artifactId>logback-classic</artifactId>
+        <version>${logback.version}</version>
+    </dependency>
+
+    <!-- SLF4J API -->
+    <dependency>
+        <groupId>org.slf4j</groupId>
+        <artifactId>slf4j-api</artifactId>
+        <version>${slf4j.version}</version>
+    </dependency>
+```
