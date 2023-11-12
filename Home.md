@@ -28,4 +28,4 @@
 - [Map и HashMap в Java: Теория](Lessons/MapAndHashMap)
 - [SocialNetwork](SocialNetwork)
 - [Unit-Test](Unit-Test)
-- [Метод `randomUUID()` класса `java.util.UUID`](Java-UUID-Random)
+- [Метод `randomUUID()` класса `java.util.UUID`](Метод-randomUUID()-класса-java.util.UUID-генерирует-случайный-UUID)
