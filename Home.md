@@ -25,7 +25,7 @@
 
 - [Logger AIT](Logger-AIT)
 - [HashSet: набор Set](HashSet-набор-Set)
-- [Map и HashMap в Java: Теория](Map-и-HashMap-в-Java:-Теория)
+- [Map и HashMap в Java: Теория](https://github.com/angelShlesser/HomeWorksAIT/wiki/Map-%D0%B8-HashMap-%D0%B2-Java:-%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F)
 - [SocialNetwork](SocialNetwork)
 - [Unit-Test](Unit‐Test)
 - [Метод `randomUUID()` класса `java.util.UUID`](Метод-randomUUID()-класса-java.util.UUID-генерирует-случайный-UUID)
