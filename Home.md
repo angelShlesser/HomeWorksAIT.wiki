@@ -4,7 +4,6 @@
 
 ## Уроки
 
-- [HashSet: набор Set](Lessons/HashSet)
 - [Уроки 34](Lessons/Lesson34)
 - [Уроки 35](Lessons/Lesson35)
 - [Уроки 35.2](Lessons/Lesson35.2)
@@ -24,8 +23,9 @@
 
 ## Другие Разделы
 
-- [Logger AIT](LoggerAIT)
-- [Map и HashMap в Java: Теория](Lessons/MapAndHashMap)
+- [Logger AIT](Logger-AIT)
+- [HashSet: набор Set](HashSet-набор-Set)
+- [Map и HashMap в Java: Теория](Map-и-HashMap-в-Java:-Теория)
 - [SocialNetwork](SocialNetwork)
 - [Unit-Test](Unit‐Test)
 - [Метод `randomUUID()` класса `java.util.UUID`](Метод-randomUUID()-класса-java.util.UUID-генерирует-случайный-UUID)
