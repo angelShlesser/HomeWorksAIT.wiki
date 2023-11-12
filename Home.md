@@ -4,8 +4,8 @@
 
 ## Уроки
 
-- [Уроки 34](Lessons-34) [Задание: Написание Unit-тестов для класса обработки строк в Java](https://github.com/angelShlesser/HomeWorksAIT/wiki/Lessons-34#%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-unit-%D1%82%D0%B5%D1%81%D1%82%D0%BE%D0%B2-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B0-%D0%BE%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B8-%D1%81%D1%82%D1%80%D0%BE%D0%BA-%D0%B2-java)
-- [Уроки 35](Lessons-35)
+- [Уроки 34](Lessons-34) **Задание: Написание Unit-тестов для класса обработки строк в Java**
+- [Уроки 35](Lessons-35) **Задание: Написание Unit-тестов для классов Book и BookManager в Java**
 - [Уроки 35.2](Lessons-35.2)
 - [Уроки 36](Lessons-36)
 - [Уроки 37](Lessons-37)
