@@ -4,9 +4,9 @@
 
 ## Уроки
 
-- [Уроки 34](Lessons/Lesson34)
-- [Уроки 35](Lessons/Lesson35)
-- [Уроки 35.2](Lessons/Lesson35.2)
+- [Уроки 34](Lesson34)
+- [Уроки 35](Lesson35)
+- [Уроки 35.2](Lesson35.2)
 - [Уроки 36](Lessons/Lesson36)
 - [Уроки 37](Lessons/Lesson37)
 - [Уроки 38](Lessons/Lesson38)
