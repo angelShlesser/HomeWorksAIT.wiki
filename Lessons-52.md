@@ -31,4 +31,4 @@
 
 ## Код решения:
 
-[Ссылка на решение](src/main/java/de/ait/homeworks52)
+[Ссылка на решение](https://github.com/angelShlesser/HomeWorksAIT/tree/master/src/main/java/de/ait/homeworks52)
