@@ -33,3 +33,7 @@
 - [SocialNetwork](SocialNetwork)
 - [Unit-Test](Unit‐Test)
 - [Метод `randomUUID()` класса `java.util.UUID`](Метод-randomUUID()-класса-java.util.UUID-генерирует-случайный-UUID)
+
+## Код решения:
+
+[Ссылка на решение](https://github.com/angelShlesser/HomeWorksAIT/tree/master/src/main/java/de/ait/homeworks53)
