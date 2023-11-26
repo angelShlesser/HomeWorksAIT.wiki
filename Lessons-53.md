@@ -49,3 +49,7 @@ public class AnimalFileHandler {
 - Создайте несколько объектов Animal и добавьте их в список.
 - Вызовите метод записи в файл с этим списком.
 - Затем вызовите метод чтения из файла, чтобы убедиться, что данные записаны и считываются корректно.
+
+## Код решения:
+
+[Ссылка на решение](https://github.com/angelShlesser/HomeWorksAIT/tree/master/src/main/java/de/ait/homeworks53)
