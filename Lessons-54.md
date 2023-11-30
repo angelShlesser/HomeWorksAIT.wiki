@@ -19,3 +19,7 @@
 ## Тестирование
 
 Создайте несколько объектов альбомов с разными жанрами и исполнителями. Протестируйте все методы класса `MusicLibrary`.
+
+## Код решения:
+
+[Ссылка на решение](https://github.com/angelShlesser/HomeWorksAIT/tree/master/src/main/java/de/ait/homeworks54)
