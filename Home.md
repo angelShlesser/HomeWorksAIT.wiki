@@ -37,4 +37,4 @@
 - [Unit-Test](Unit‐Test)
 - [Метод `randomUUID()` класса `java.util.UUID`](Метод-randomUUID()-класса-java.util.UUID-генерирует-случайный-UUID)
 - [Enum](Enum)
-- [Java Time API](Java Time API)
+- [Java Time API](Java-Time-API)
