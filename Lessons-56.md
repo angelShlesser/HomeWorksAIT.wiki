@@ -30,3 +30,4 @@
 ---
 ### _Информации по теме_:
 - [Java Time API](Java-Time-API)
+- [Код решения](https://github.com/angelShlesser/HomeWorksAIT/tree/master/src/main/java/de/ait/homeworks55)
