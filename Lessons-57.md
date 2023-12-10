@@ -24,5 +24,5 @@
 
 ---
 ### _Информации по теме_:
-- [Двумерный массив в Java](Java-myArray)
+- [Двумерный массив в Java](Двумерный-массив-в-Java)
 - [Код решения](https://github.com/angelShlesser/HomeWorksAIT/tree/master/src/main/java/de/ait/homeworks57)
