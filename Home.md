@@ -40,4 +40,4 @@
 - [Метод `randomUUID()` класса `java.util.UUID`](Метод-randomUUID()-класса-java.util.UUID-генерирует-случайный-UUID)
 - [Enum](Enum)
 - [Java Time API](Java-Time-API)
-- [Lambda-выражения в Java](Java-Time)
+- [Lambda-выражения в Java](Lambda‐выражения-в-Java)
