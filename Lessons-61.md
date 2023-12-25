@@ -23,3 +23,7 @@
 ## Задание 6: Параллельное Приготовление Напитков
 
 **Задача:** Используя классы `BartenderThread`, `CoffeeMakerThread` и `SommelierThread`, запустите их одновременно для имитации одновременного приготовления различных напитков в кафе.
+
+---
+### _Информации по теме_:
+- [Код решения](https://github.com/angelShlesser/HomeWorksAIT/tree/master/src/main/java/de/ait/homeworks61)
